@@ -3,24 +3,356 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my frist Website</title>
+
+    <meta
+      name="description"
+      content="Usaame Haaji - Aspiring Software Developer, Law Student and LegalTech Enthusiast."
+    />
+
+    <title>Usaame Haaji | Portfolio</title>
+
     <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <script src="script.js" defer></script>
   </head>
+
   <body>
+    <!-- Header -->
     <header>
-      <h1>usaame <span style="color: #007bff">Haaji</span></h1>
-      <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Projects</a>
-        <a href="#">Contact</a>
+      <a href="#home" class="logo"> Usaame <span>Haaji</span> </a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-controls="navigation"
+        aria-expanded="false"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
       </nav>
     </header>
+
+    <main class="container">
+      <!-- Hero Section -->
+      <section class="hero-section" id="home">
+        <div class="hero-content">
+          <div class="availability">
+            <span class="status-dot"></span>
+            Open to Learning & Collaboration
+          </div>
+
+          <h1>
+            Hi, I'm <br />
+            <span>Usaame Haaji</span>
+          </h1>
+
+          <!-- Animated Text -->
+          <h2 class="hero-role">
+            <span class="sr-only"
+              >Aspiring Software Developer, Law Student and LegalTech
+              Enthusiast</span
+            >
+            <span id="rotating-text" aria-hidden="true">
+              Aspiring Software Developer
+            </span>
+          </h2>
+
+          <p>
+            Passionate about building digital solutions and exploring the
+            intersection of law and technology.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">
+              <i class="fa-solid fa-code"></i>
+              View My Projects
+            </a>
+
+            <a href="#contact" class="btn-secondary">
+              <i class="fa-solid fa-envelope"></i>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="./usaame haaji.png Remove Bcg.png" alt="Usaame Haaji" />
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about-section reveal" id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <p>
+          I'm Usaame Haaji, a law student at Somali National University and an
+          aspiring software developer passionate about web development, legal
+          research, and LegalTech.
+        </p>
+
+        <p>
+          My goal is to bridge the gap between law and technology by developing
+          innovative digital solutions that address real-world challenges.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Software Development</h3>
+            <p>Building modern and responsive web applications.</p>
+          </div>
+
+          <div class="about-card">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <h3>Law & Legal Research</h3>
+            <p>Exploring legal principles, research, and justice.</p>
+          </div>
+
+          <div class="about-card">
+            <i class="fa-solid fa-microchip"></i>
+            <h3>LegalTech</h3>
+            <p>Connecting legal knowledge with digital innovation.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="skills-section reveal" id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <p class="section-description">
+          Technologies and professional skills I'm developing.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <i class="fa-brands fa-html5 html-icon"></i>
+            <h3>HTML5</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-css3-alt css-icon"></i>
+            <h3>CSS3</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-js js-icon"></i>
+            <h3>JavaScript</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-git-alt git-icon"></i>
+            <h3>Git</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+          </div>
+
+          <div class="skill-card">
+            <i class="fa-solid fa-scale-balanced law-icon"></i>
+            <h3>Legal Research</h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects-section reveal" id="projects">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <p class="section-description">
+          Explore my personal projects and software development journey.
+        </p>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <i class="fa-solid fa-robot project-icon"></i>
+
+            <h3>Garaad Bot</h3>
+            <p>A personal bot development project.</p>
+
+            <a
+              href="https://github.com/usaame-haaji/garaad-bot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <div class="project-card">
+            <i class="fa-solid fa-comments project-icon"></i>
+
+            <h3>Hi Message</h3>
+            <p>A personal software development project.</p>
+
+            <a
+              href="https://github.com/usaame-haaji/hi-message"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <div class="project-card">
+            <i class="fa-solid fa-laptop-code project-icon"></i>
+
+            <h3>Portfolio Website</h3>
+
+            <p>
+              A responsive personal portfolio built using HTML, CSS, and
+              JavaScript.
+            </p>
+
+            <a
+              href="https://github.com/usaame-haaji/HTML-CSS-Portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Project
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section reveal" id="contact">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="section-description">
+          Let's connect and discuss software development, law, technology, and
+          collaboration opportunities.
+        </p>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Full Name"
+              aria-label="Full Name"
+              required
+            />
+
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="Email Address"
+              aria-label="Email Address"
+              required
+            />
+          </div>
+
+          <textarea
+            name="message"
+            id="message"
+            placeholder="Your Message"
+            aria-label="Your Message"
+            rows="6"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn-primary">
+            Send Message
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <p id="form-status" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        &copy; <span id="year">2026</span>
+        Usaame Haaji. All rights reserved.
+      </p>
+
+      <div class="social-links">
+        <a
+          href="https://github.com/usaame-haaji"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="GitHub"
+          aria-label="GitHub"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/usaamehaaji"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="LinkedIn"
+          aria-label="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+
+        <a
+          href="https://x.com/usaamehaajidev"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="X"
+          aria-label="X"
+        >
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+
+        <a
+          href="https://discord.com/channels/@me"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Discord"
+          aria-label="Discord"
+        >
+          <i class="fa-brands fa-discord"></i>
+        </a>
+
+        <a
+          href="mailto:Usaamehaji10@gmail.com"
+          title="Email"
+          aria-label="Email"
+        >
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
   </body>
 </html>
