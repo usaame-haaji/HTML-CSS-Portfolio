@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://usaamehaaji.pages.dev/sitemap.xml
