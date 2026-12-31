@@ -16,6 +16,8 @@
     <meta name="robots" content="index, follow" />
 
     <link rel="canonical" href="https://usaamehaaji.pages.dev/" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#191310" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -31,7 +33,7 @@
 
     <meta
       property="og:image"
-      content="https://usaamehaaji.pages.dev/usaame%20haaji.png%20Remove%20Bcg.png"
+      content="https://usaamehaaji.pages.dev/assets/share.jpg"
     />
 
     <!-- Twitter / X Cards -->
@@ -46,7 +48,7 @@
 
     <meta
       name="twitter:image"
-      content="https://usaamehaaji.pages.dev/usaame%20haaji.png%20Remove%20Bcg.png"
+      content="https://usaamehaaji.pages.dev/assets/share.jpg"
     />
 
     <!-- Structured Data (JSON-LD) -->
@@ -56,7 +58,7 @@
         "@type": "Person",
         "name": "Usaame Haaji",
         "url": "https://usaamehaaji.pages.dev/",
-        "image": "https://usaamehaaji.pages.dev/usaame%20haaji.png%20Remove%20Bcg.png",
+        "image": "https://usaamehaaji.pages.dev/assets/share.jpg",
         "description": "Aspiring Software Developer, Law Student and LegalTech Enthusiast.",
         "affiliation": {
           "@type": "CollegeOrUniversity",
@@ -83,7 +85,7 @@
     </script>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="./Style.css" />
+    <link rel="stylesheet" href="css/style.css" />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -101,7 +103,7 @@
     />
 
     <!-- JavaScript -->
-    <script src="script.js" defer></script>
+    <script src="js/main.js" defer></script>
   </head>
 
   <body>
@@ -116,7 +118,7 @@
         aria-controls="navigation"
         aria-expanded="false"
       >
-        <i class="fa-solid fa-bars"></i>
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
       </button>
 
       <nav id="navigation">
@@ -134,7 +136,7 @@
         <div class="hero-content">
           <div class="availability">
             <span class="status-dot"></span>
-            Open to Learning & Collaboration
+            Open to Learning &amp; Collaboration
           </div>
 
           <h1>
@@ -154,8 +156,8 @@
           </h2>
 
           <p>
-            Passionate about building digital solutions and exploring the
-            intersection of law and technology.
+            I build web tools for Somali law students and lawyers, in Somali
+            and English.
           </p>
 
           <div class="hero-buttons">
@@ -172,7 +174,13 @@
         </div>
 
         <div class="hero-image">
-          <img src="./usaame haaji.png Remove Bcg.png" alt="Usaame Haaji" />
+          <img
+            src="assets/usaame-haaji.webp"
+            alt="Usaame Haaji in a blue suit, smiling"
+            width="800"
+            height="800"
+            fetchpriority="high"
+          />
         </div>
       </section>
 
@@ -187,27 +195,28 @@
         </p>
 
         <p>
-          My goal is to bridge the gap between law and technology by developing
-          innovative digital solutions that address real-world challenges.
+          My goal is to bring law and technology closer together. My tools cite
+          sources, track court dates, write simple contracts and teach legal
+          words. They are free to use and their code is open.
         </p>
 
         <div class="about-grid">
           <div class="about-card">
             <i class="fa-solid fa-code"></i>
             <h3>Software Development</h3>
-            <p>Building modern and responsive web applications.</p>
+            <p>Fast, responsive websites and Discord bots, written in JavaScript.</p>
           </div>
 
           <div class="about-card">
             <i class="fa-solid fa-scale-balanced"></i>
-            <h3>Law & Legal Research</h3>
-            <p>Exploring legal principles, research, and justice.</p>
+            <h3>Law &amp; Legal Research</h3>
+            <p>Finding, reading and citing the sources behind a legal argument.</p>
           </div>
 
           <div class="about-card">
             <i class="fa-solid fa-microchip"></i>
             <h3>LegalTech</h3>
-            <p>Connecting legal knowledge with digital innovation.</p>
+            <p>Turning everyday legal work into tools that people can use.</p>
           </div>
         </div>
       </section>
@@ -258,61 +267,102 @@
         <h2 class="section-title">My <span>Projects</span></h2>
 
         <p class="section-description">
-          Explore my personal projects and software development journey.
+          Four tools for legal work, two Discord bots and an event website.
         </p>
 
+        <div class="featured-grid">
+          <article class="project-card featured">
+            <img
+              src="assets/projects/tixraac.webp"
+              alt="A citation form with the finished footnote beside it"
+              width="960"
+              height="600"
+              loading="lazy"
+            />
+            <h3>Tixraac</h3>
+            <p>Builds OSCOLA 5 footnotes and bibliographies, and shows how each part of a citation is formed.</p>
+            <div class="project-links">
+              <a href="https://usaame-haaji.github.io/tixraac/">Open Tixraac</a>
+              <a href="https://github.com/usaame-haaji/tixraac">See the code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured">
+            <img
+              src="assets/projects/galmaal.webp"
+              alt="Case files as folders, with a list of the dates coming up"
+              width="960"
+              height="600"
+              loading="lazy"
+            />
+            <h3>Galmaal</h3>
+            <p>Keeps cases and court dates in order, and puts the most urgent one on top.</p>
+            <div class="project-links">
+              <a href="https://usaame-haaji.github.io/galmaal/">Open Galmaal</a>
+              <a href="https://github.com/usaame-haaji/galmaal">See the code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured">
+            <img
+              src="assets/projects/heshiis.webp"
+              alt="A rental agreement in Somali and English side by side"
+              width="960"
+              height="600"
+              loading="lazy"
+            />
+            <h3>Heshiis</h3>
+            <p>Writes rental, service and loan agreements in Somali and English, ready to print.</p>
+            <div class="project-links">
+              <a href="https://usaame-haaji.github.io/heshiis/">Open Heshiis</a>
+              <a href="https://github.com/usaame-haaji/heshiis">See the code</a>
+            </div>
+          </article>
+
+          <article class="project-card featured">
+            <img
+              src="assets/projects/erey-sharci.webp"
+              alt="A flashcard showing the Somali word xukun and its English meaning, judgment"
+              width="960"
+              height="600"
+              loading="lazy"
+            />
+            <h3>Erey Sharci</h3>
+            <p>Teaches legal words in both languages with flashcards that return at the right time.</p>
+            <div class="project-links">
+              <a href="https://usaame-haaji.github.io/erey-sharci/">Open Erey Sharci</a>
+              <a href="https://github.com/usaame-haaji/erey-sharci">See the code</a>
+            </div>
+          </article>
+        </div>
+
         <div class="projects-grid">
-          <div class="project-card">
-            <i class="fa-solid fa-robot project-icon"></i>
-
+          <article class="project-card">
+            <i class="fa-solid fa-robot project-icon" aria-hidden="true"></i>
             <h3>Garaad Bot</h3>
-            <p>A personal bot development project.</p>
+            <p>A Somali quiz bot for Discord, with duels, team games and a coin economy.</p>
+            <div class="project-links">
+              <a href="https://github.com/usaame-haaji/garaad-bot">See the code</a>
+            </div>
+          </article>
 
-            <a
-              href="https://github.com/usaame-haaji/garaad-bot"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
+          <article class="project-card">
+            <i class="fa-solid fa-comments project-icon" aria-hidden="true"></i>
+            <h3>HiMessage</h3>
+            <p>A Discord bot that lets members send messages without showing their name.</p>
+            <div class="project-links">
+              <a href="https://github.com/usaame-haaji/hi-message">See the code</a>
+            </div>
+          </article>
 
-          <div class="project-card">
-            <i class="fa-solid fa-comments project-icon"></i>
-
-            <h3>Hi Message</h3>
-            <p>A personal software development project.</p>
-
-            <a
-              href="https://github.com/usaame-haaji/hi-message"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
-
-          <div class="project-card">
-            <i class="fa-solid fa-laptop-code project-icon"></i>
-
-            <h3>Portfolio Website</h3>
-
-            <p>
-              A responsive personal portfolio built using HTML, CSS, and
-              JavaScript.
-            </p>
-
-            <a
-              href="https://github.com/usaame-haaji/HTML-CSS-Portfolio"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              View Project
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-          </div>
+          <article class="project-card">
+            <i class="fa-solid fa-calendar-days project-icon" aria-hidden="true"></i>
+            <h3>Somali Tech Night</h3>
+            <p>A one-page website for a tech meetup, built with HTML and CSS.</p>
+            <div class="project-links">
+              <a href="https://github.com/usaame-haaji/Somali-Tech-Night">See the code</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -403,15 +453,6 @@
           <i class="fa-brands fa-x-twitter"></i>
         </a>
 
-        <a
-          href="https://discord.com/channels/@me"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Discord"
-          aria-label="Discord"
-        >
-          <i class="fa-brands fa-discord"></i>
-        </a>
 
         <a
           href="mailto:Usaamehaji10@gmail.com"

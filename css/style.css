@@ -443,18 +443,36 @@ nav a.active::after {
   margin-bottom: 24px;
 }
 
-.project-card a {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
   margin-top: auto;
+}
+
+.project-links a {
   color: var(--primary-light);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
 }
 
-.project-card a:hover {
+.project-links a:hover {
   text-decoration: underline;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.featured img {
+  display: block;
+  width: calc(100% + 48px);
+  height: auto;
+  margin: -24px -24px 24px;
+  border-bottom: 1px solid var(--border);
+  border-radius: 11px 11px 0 0;
 }
 
 /* Contact Section */
@@ -661,6 +679,7 @@ button:focus-visible {
   }
 
   .about-grid,
+  .featured-grid,
   .projects-grid {
     grid-template-columns: 1fr;
   }
