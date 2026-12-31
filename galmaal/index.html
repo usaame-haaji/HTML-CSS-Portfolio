@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Galmaal: kiisaska iyo ballamaha</title>
+    <meta
+      name="description"
+      content="Case and deadline tracker for lawyers, in Somali and English. Maareynta kiisaska iyo ballamaha maxkamadda."
+    />
+    <meta name="theme-color" content="#1f3350" />
+    <meta property="og:title" content="Galmaal: cases and deadlines in Somali and English" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://usaamehaaji.pages.dev/galmaal/" />
+    <meta property="og:url" content="https://usaamehaaji.pages.dev/galmaal/" />
+    <meta property="og:image" content="https://usaamehaaji.pages.dev/assets/projects/galmaal.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon-180.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1><img src="assets/icon.svg" alt="" width="44" height="44" />Galmaal</h1>
+        <p data-word="tagline"></p>
+      </div>
+      <button type="button" class="link" id="language" data-word="other"></button>
+    </header>
+
+    <main>
+      <div class="side">
+        <section class="agenda" aria-labelledby="agenda-title">
+          <h2 id="agenda-title" data-word="coming"></h2>
+          <ol id="agenda"></ol>
+          <p id="agenda-empty" data-word="nothingComing"></p>
+          <button type="button" class="link" id="calendar" data-word="calendar"></button>
+        </section>
+
+        <form class="calculator" id="calculator">
+          <h2 data-word="calculator"></h2>
+          <label><span data-word="from"></span><input type="date" id="calc-from" required /></label>
+          <label><span data-word="days"></span><input type="number" id="calc-days" min="0" max="3650" value="30" required /></label>
+          <label class="check"><input type="checkbox" id="calc-working" /><span data-word="workingOnly"></span></label>
+          <p class="result"><span data-word="lastDay"></span> <output id="calc-result" for="calc-from calc-days calc-working"></output></p>
+          <small data-word="calculatorNote"></small>
+        </form>
+      </div>
+
+      <section class="cabinet" aria-labelledby="cases-title">
+        <div class="cabinet-head">
+          <h2 id="cases-title" data-word="cases"></h2>
+          <input type="search" id="search" data-word-placeholder="search" />
+          <button type="button" class="primary" id="new-case" data-word="newCase"></button>
+        </div>
+        <ul id="folders"></ul>
+        <div id="cases-empty">
+          <p></p>
+          <button type="button" class="link" id="example" data-word="example"></button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p data-word="privacy"></p>
+      <p class="tools">
+        <button type="button" class="link" id="backup" data-word="backup"></button>
+        <button type="button" class="link" id="restore" data-word="restore"></button>
+        <input type="file" id="restore-file" accept="application/json,.json" hidden />
+        <span><span data-word="builtBy"></span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a>. <a href="https://usaamehaaji.pages.dev/#projects" data-word="moreTools"></a></span>
+      </p>
+    </footer>
+
+    <dialog id="editor" aria-labelledby="case-title-label">
+      <form method="dialog" id="case-form" novalidate>
+        <div class="wide">
+          <label for="case-title" id="case-title-label" data-word="title"></label>
+          <input id="case-title" name="title" maxlength="200" autocomplete="off" />
+          <p class="error" id="case-error" role="alert"></p>
+        </div>
+        <label><span data-word="number"></span><input name="number" maxlength="200" autocomplete="off" /></label>
+        <label><span data-word="stage"></span><select name="stage"></select></label>
+        <label><span data-word="client"></span><input name="client" maxlength="200" autocomplete="off" /></label>
+        <label><span data-word="court"></span><input name="court" maxlength="200" autocomplete="off" /></label>
+        <fieldset class="wide">
+          <legend data-word="dates"></legend>
+          <div id="case-dates"></div>
+          <button type="button" class="link" id="add-date" data-word="addDate"></button>
+        </fieldset>
+        <label class="wide"><span data-word="notes"></span><textarea name="notes" rows="4" maxlength="5000"></textarea></label>
+        <div class="wide actions">
+          <button type="submit" class="primary" value="save" data-word="save"></button>
+          <button type="button" class="link" id="close-editor" data-word="close"></button>
+          <button type="button" class="link danger" id="delete-case" data-word="remove"></button>
+        </div>
+      </form>
+    </dialog>
+    <p id="toast" role="status"></p>
+  </body>
+</html>

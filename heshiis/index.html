@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Heshiis: diyaari heshiis qoran</title>
+    <meta
+      name="description"
+      content="Contract builder in Somali and English. Heshiis kiro, adeeg iyo amaah: buuxi foomka, daabac heshiiska."
+    />
+    <meta name="theme-color" content="#4a1f3d" />
+    <meta property="og:title" content="Heshiis: contracts in Somali and English" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://usaamehaaji.pages.dev/heshiis/" />
+    <meta property="og:url" content="https://usaamehaaji.pages.dev/heshiis/" />
+    <meta property="og:image" content="https://usaamehaaji.pages.dev/assets/projects/heshiis.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon-180.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <div class="desk">
+      <div class="panel">
+        <header>
+          <h1><img src="assets/icon.svg" alt="" width="44" height="44" />Heshiis</h1>
+          <button type="button" class="link" id="language" data-word="other"></button>
+          <p data-word="tagline"></p>
+        </header>
+
+        <form id="form" autocomplete="off">
+          <fieldset class="kinds">
+            <legend data-word="kind"></legend>
+            <div id="kinds"></div>
+          </fieldset>
+          <button type="button" class="link" id="example" data-word="example"></button>
+          <div id="fields"></div>
+          <button type="button" class="link" id="clear" data-word="clear"></button>
+        </form>
+
+        <footer>
+          <p data-word="disclaimer"></p>
+          <p><span data-word="builtBy"></span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a>. <a href="https://usaamehaaji.pages.dev/#projects" data-word="moreTools"></a></p>
+        </footer>
+      </div>
+
+      <main>
+        <div class="toolbar">
+          <fieldset class="view">
+            <legend data-word="show"></legend>
+            <label><input type="radio" name="view" value="so" /><span data-word="showSo"></span></label>
+            <label><input type="radio" name="view" value="en" /><span data-word="showEn"></span></label>
+            <label><input type="radio" name="view" value="both" /><span data-word="showBoth"></span></label>
+          </fieldset>
+          <button type="button" class="primary" id="print" data-word="print"></button>
+          <button type="button" class="link" id="copy" data-word="copy"></button>
+        </div>
+        <div class="status" role="status">
+          <p id="progress"></p>
+          <ul id="warnings"></ul>
+        </div>
+        <article id="paper"></article>
+      </main>
+    </div>
+    <p id="toast" role="status"></p>
+  </body>
+</html>

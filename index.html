@@ -87,21 +87,6 @@
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-    <link
-      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-
     <!-- JavaScript -->
     <script src="js/main.js" defer></script>
   </head>
@@ -118,14 +103,14 @@
         aria-controls="navigation"
         aria-expanded="false"
       >
-        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#bars"></use></svg>
       </button>
 
       <nav id="navigation">
         <a href="#home" class="active">Home</a>
+        <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -156,20 +141,31 @@
           </h2>
 
           <p>
-            I build web tools for Somali law students and lawyers, in Somali
-            and English.
+            I build systems and tools for Somali lawyers and law students, in
+            Somali and English.
           </p>
 
           <div class="hero-buttons">
             <a href="#projects" class="btn-primary">
-              <i class="fa-solid fa-code"></i>
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#code"></use></svg>
               View My Projects
             </a>
 
             <a href="#contact" class="btn-secondary">
-              <i class="fa-solid fa-envelope"></i>
+              <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#envelope"></use></svg>
               Contact Me
             </a>
+          </div>
+
+          <div class="hero-apps">
+            <a href="https://galmaal-xafiis.usaamehaji10.workers.dev/" title="Galmaal Xafiis"><img src="assets/icons/galmaal-xafiis.svg" alt="Galmaal Xafiis" width="52" height="52" /></a>
+            <a href="tixraac/" title="Tixraac"><img src="assets/icons/tixraac.svg" alt="Tixraac" width="52" height="52" /></a>
+            <a href="galmaal/" title="Galmaal"><img src="assets/icons/galmaal.svg" alt="Galmaal" width="52" height="52" /></a>
+            <a href="heshiis/" title="Heshiis"><img src="assets/icons/heshiis.svg" alt="Heshiis" width="52" height="52" /></a>
+            <a href="erey-sharci/" title="Erey Sharci"><img src="assets/icons/erey-sharci.svg" alt="Erey Sharci" width="52" height="52" /></a>
+            <a href="garaad-bot/" title="Garaad Bot"><img src="assets/icons/garaad-bot.svg" alt="Garaad Bot" width="52" height="52" /></a>
+            <a href="hi-message/" title="HiMessage"><img src="assets/icons/hi-message.svg" alt="HiMessage" width="52" height="52" /></a>
+            <a href="somali-tech-night/" title="Somali Tech Night"><img src="assets/icons/somali-tech-night.svg" alt="Somali Tech Night" width="52" height="52" /></a>
           </div>
         </div>
 
@@ -184,6 +180,164 @@
         </div>
       </section>
 
+      <!-- Projects Section -->
+      <section class="projects-section reveal" id="projects">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <p class="section-description">
+          One system for law offices, four free tools for legal work, two
+          Discord bots and an event website. Every one opens in your browser.
+        </p>
+
+          <article class="project-card project-main">
+            <a class="project-cover" href="https://galmaal-xafiis.usaamehaji10.workers.dev/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/galmaal-xafiis.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/galmaal-xafiis.svg" alt="" width="52" height="52" />
+                <h3>Galmaal Xafiis</h3>
+              </div>
+              <p>A complete system for law offices, in Somali and English: clients, cases, court dates, money, and agreements and invoices that are ready to print. It runs online and installs on a phone like an app.</p>
+              <ul class="project-tags"><li>Node.js</li><li>Postgres</li><li>Supabase</li><li>Cloudflare</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="https://galmaal-xafiis.usaamehaji10.workers.dev/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Open the system</a>
+                
+              </div>
+            </div>
+          </article>
+
+        <div class="featured-grid">
+          <article class="project-card ">
+            <a class="project-cover" href="tixraac/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/tixraac.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/tixraac.svg" alt="" width="52" height="52" />
+                <h3>Tixraac</h3>
+              </div>
+              <p>Builds OSCOLA 5 footnotes and bibliographies, and shows how each part of a citation is formed.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>Law students</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="tixraac/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Open Tixraac</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/tixraac"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card ">
+            <a class="project-cover" href="galmaal/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/galmaal.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/galmaal.svg" alt="" width="52" height="52" />
+                <h3>Galmaal</h3>
+              </div>
+              <p>The small, free version: keeps cases and court dates in order in one browser, with the most urgent on top.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>Lawyers</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="galmaal/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Open Galmaal</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/galmaal"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card ">
+            <a class="project-cover" href="heshiis/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/heshiis.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/heshiis.svg" alt="" width="52" height="52" />
+                <h3>Heshiis</h3>
+              </div>
+              <p>Writes rental, service and loan agreements in Somali and English, ready to print.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>Contracts</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="heshiis/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Open Heshiis</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/heshiis"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card ">
+            <a class="project-cover" href="erey-sharci/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/erey-sharci.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/erey-sharci.svg" alt="" width="52" height="52" />
+                <h3>Erey Sharci</h3>
+              </div>
+              <p>Teaches legal words in both languages with flashcards that return at the right time.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>Learning</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="erey-sharci/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Open Erey Sharci</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/erey-sharci"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card ">
+            <a class="project-cover" href="garaad-bot/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/garaad-bot.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/garaad-bot.svg" alt="" width="52" height="52" />
+                <h3>Garaad Bot</h3>
+              </div>
+              <p>A Somali quiz bot for Discord, with duels, team games and a coin economy. Play five questions on its page.</p>
+              <ul class="project-tags"><li>Node.js</li><li>Discord</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="garaad-bot/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Play</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/garaad-bot"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card ">
+            <a class="project-cover" href="hi-message/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/hi-message.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/hi-message.svg" alt="" width="52" height="52" />
+                <h3>HiMessage</h3>
+              </div>
+              <p>A Discord bot that lets members send messages without showing their name.</p>
+              <ul class="project-tags"><li>Node.js</li><li>Discord</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="hi-message/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Try it</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/hi-message"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card ">
+            <a class="project-cover" href="somali-tech-night/" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/somali-tech-night.webp" alt="" width="1200" height="750" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <div class="project-name">
+                <img src="assets/icons/somali-tech-night.svg" alt="" width="52" height="52" />
+                <h3>Somali Tech Night</h3>
+              </div>
+              <p>A one-page website for a tech meetup, built with HTML and CSS.</p>
+              <ul class="project-tags"><li>HTML</li><li>CSS</li></ul>
+              <div class="project-links">
+                <a class="btn-primary" href="somali-tech-night/"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right-from-square"></use></svg> Open</a>
+                <a class="btn-secondary" href="https://github.com/usaame-haaji/Somali-Tech-Night"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg> Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <!-- About Section -->
       <section class="about-section reveal" id="about">
         <h2 class="section-title">About <span>Me</span></h2>
@@ -195,26 +349,27 @@
         </p>
 
         <p>
-          My goal is to bring law and technology closer together. My tools cite
-          sources, track court dates, write simple contracts and teach legal
-          words. They are free to use and their code is open.
+          My goal is to bring law and technology closer together. Galmaal
+          Xafiis runs a whole law office. My free tools cite sources, track
+          court dates, write simple contracts and teach legal words, and their
+          code is open.
         </p>
 
         <div class="about-grid">
           <div class="about-card">
-            <i class="fa-solid fa-code"></i>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#code"></use></svg>
             <h3>Software Development</h3>
             <p>Fast, responsive websites and Discord bots, written in JavaScript.</p>
           </div>
 
           <div class="about-card">
-            <i class="fa-solid fa-scale-balanced"></i>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#scale-balanced"></use></svg>
             <h3>Law &amp; Legal Research</h3>
             <p>Finding, reading and citing the sources behind a legal argument.</p>
           </div>
 
           <div class="about-card">
-            <i class="fa-solid fa-microchip"></i>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#microchip"></use></svg>
             <h3>LegalTech</h3>
             <p>Turning everyday legal work into tools that people can use.</p>
           </div>
@@ -231,138 +386,34 @@
 
         <div class="skills-grid">
           <div class="skill-card">
-            <i class="fa-brands fa-html5 html-icon"></i>
+            <svg class="icon html-icon" aria-hidden="true"><use href="assets/icons.svg#html5"></use></svg>
             <h3>HTML5</h3>
           </div>
 
           <div class="skill-card">
-            <i class="fa-brands fa-css3-alt css-icon"></i>
+            <svg class="icon css-icon" aria-hidden="true"><use href="assets/icons.svg#css3-alt"></use></svg>
             <h3>CSS3</h3>
           </div>
 
           <div class="skill-card">
-            <i class="fa-brands fa-js js-icon"></i>
+            <svg class="icon js-icon" aria-hidden="true"><use href="assets/icons.svg#js"></use></svg>
             <h3>JavaScript</h3>
           </div>
 
           <div class="skill-card">
-            <i class="fa-brands fa-git-alt git-icon"></i>
+            <svg class="icon git-icon" aria-hidden="true"><use href="assets/icons.svg#git-alt"></use></svg>
             <h3>Git</h3>
           </div>
 
           <div class="skill-card">
-            <i class="fa-brands fa-github"></i>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg>
             <h3>GitHub</h3>
           </div>
 
           <div class="skill-card">
-            <i class="fa-solid fa-scale-balanced law-icon"></i>
+            <svg class="icon law-icon" aria-hidden="true"><use href="assets/icons.svg#scale-balanced"></use></svg>
             <h3>Legal Research</h3>
           </div>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section class="projects-section reveal" id="projects">
-        <h2 class="section-title">My <span>Projects</span></h2>
-
-        <p class="section-description">
-          Four tools for legal work, two Discord bots and an event website.
-        </p>
-
-        <div class="featured-grid">
-          <article class="project-card featured">
-            <img
-              src="assets/projects/tixraac.webp"
-              alt="A citation form with the finished footnote beside it"
-              width="960"
-              height="600"
-              loading="lazy"
-            />
-            <h3>Tixraac</h3>
-            <p>Builds OSCOLA 5 footnotes and bibliographies, and shows how each part of a citation is formed.</p>
-            <div class="project-links">
-              <a href="https://usaame-haaji.github.io/tixraac/">Open Tixraac</a>
-              <a href="https://github.com/usaame-haaji/tixraac">See the code</a>
-            </div>
-          </article>
-
-          <article class="project-card featured">
-            <img
-              src="assets/projects/galmaal.webp"
-              alt="Case files as folders, with a list of the dates coming up"
-              width="960"
-              height="600"
-              loading="lazy"
-            />
-            <h3>Galmaal</h3>
-            <p>Keeps cases and court dates in order, and puts the most urgent one on top.</p>
-            <div class="project-links">
-              <a href="https://usaame-haaji.github.io/galmaal/">Open Galmaal</a>
-              <a href="https://github.com/usaame-haaji/galmaal">See the code</a>
-            </div>
-          </article>
-
-          <article class="project-card featured">
-            <img
-              src="assets/projects/heshiis.webp"
-              alt="A rental agreement in Somali and English side by side"
-              width="960"
-              height="600"
-              loading="lazy"
-            />
-            <h3>Heshiis</h3>
-            <p>Writes rental, service and loan agreements in Somali and English, ready to print.</p>
-            <div class="project-links">
-              <a href="https://usaame-haaji.github.io/heshiis/">Open Heshiis</a>
-              <a href="https://github.com/usaame-haaji/heshiis">See the code</a>
-            </div>
-          </article>
-
-          <article class="project-card featured">
-            <img
-              src="assets/projects/erey-sharci.webp"
-              alt="A flashcard showing the Somali word xukun and its English meaning, judgment"
-              width="960"
-              height="600"
-              loading="lazy"
-            />
-            <h3>Erey Sharci</h3>
-            <p>Teaches legal words in both languages with flashcards that return at the right time.</p>
-            <div class="project-links">
-              <a href="https://usaame-haaji.github.io/erey-sharci/">Open Erey Sharci</a>
-              <a href="https://github.com/usaame-haaji/erey-sharci">See the code</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <i class="fa-solid fa-robot project-icon" aria-hidden="true"></i>
-            <h3>Garaad Bot</h3>
-            <p>A Somali quiz bot for Discord, with duels, team games and a coin economy.</p>
-            <div class="project-links">
-              <a href="https://github.com/usaame-haaji/garaad-bot">See the code</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <i class="fa-solid fa-comments project-icon" aria-hidden="true"></i>
-            <h3>HiMessage</h3>
-            <p>A Discord bot that lets members send messages without showing their name.</p>
-            <div class="project-links">
-              <a href="https://github.com/usaame-haaji/hi-message">See the code</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <i class="fa-solid fa-calendar-days project-icon" aria-hidden="true"></i>
-            <h3>Somali Tech Night</h3>
-            <p>A one-page website for a tech meetup, built with HTML and CSS.</p>
-            <div class="project-links">
-              <a href="https://github.com/usaame-haaji/Somali-Tech-Night">See the code</a>
-            </div>
-          </article>
         </div>
       </section>
 
@@ -407,7 +458,7 @@
 
           <button type="submit" class="btn-primary">
             Send Message
-            <i class="fa-solid fa-paper-plane"></i>
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#paper-plane"></use></svg>
           </button>
 
           <p id="form-status" role="status"></p>
@@ -430,7 +481,7 @@
           title="GitHub"
           aria-label="GitHub"
         >
-          <i class="fa-brands fa-github"></i>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#github"></use></svg>
         </a>
 
         <a
@@ -440,7 +491,7 @@
           title="LinkedIn"
           aria-label="LinkedIn"
         >
-          <i class="fa-brands fa-linkedin"></i>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#linkedin"></use></svg>
         </a>
 
         <a
@@ -450,7 +501,7 @@
           title="X"
           aria-label="X"
         >
-          <i class="fa-brands fa-x-twitter"></i>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#x-twitter"></use></svg>
         </a>
 
 
@@ -459,14 +510,14 @@
           title="Email"
           aria-label="Email"
         >
-          <i class="fa-solid fa-envelope"></i>
+          <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#envelope"></use></svg>
         </a>
       </div>
     </footer>
 
     <!-- Back to Top Button -->
     <button id="back-to-top" aria-label="Back to top">
-      <i class="fa-solid fa-arrow-up"></i>
+      <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up"></use></svg>
     </button>
   </body>
 </html>

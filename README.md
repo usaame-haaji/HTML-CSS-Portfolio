@@ -1,18 +1,23 @@
 # Usaame Haaji: portfolio
 
-My personal website, built with plain HTML, CSS and JavaScript.
+My personal website, and the home of everything I have made. Plain HTML, CSS and JavaScript.
 
-**[Open the website](https://usaame-haaji.github.io/HTML-CSS-Portfolio/)**
+**[Open the website](https://usaamehaaji.pages.dev/)**
 
-![The top of the portfolio, with my name and photo](docs/screenshot.png)
+![The top of the portfolio, with my name, my photo and the icons of my projects](docs/screenshot.png)
 
-## What is inside
+## The projects
 
-- One responsive page: about, skills, projects and contact.
-- A menu that works with a keyboard and on a phone.
-- Less motion for visitors who have asked their device for it.
-- Search and share details: a description, structured data, a sitemap and a share image.
-- A contact form that opens the visitor's own email app, so no data is collected.
+| | Project | What it does |
+| --- | --- | --- |
+| <img src="assets/icons/galmaal-xafiis.svg" width="36" alt=""> | [Galmaal Xafiis](https://galmaal-xafiis.usaamehaji10.workers.dev/) | A complete system for law offices |
+| <img src="assets/icons/tixraac.svg" width="36" alt=""> | [Tixraac](https://usaamehaaji.pages.dev/tixraac/) | OSCOLA 5 footnotes and bibliographies |
+| <img src="assets/icons/galmaal.svg" width="36" alt=""> | [Galmaal](https://usaamehaaji.pages.dev/galmaal/) | Cases and court dates in one browser |
+| <img src="assets/icons/heshiis.svg" width="36" alt=""> | [Heshiis](https://usaamehaaji.pages.dev/heshiis/) | Contracts in Somali and English |
+| <img src="assets/icons/erey-sharci.svg" width="36" alt=""> | [Erey Sharci](https://usaamehaaji.pages.dev/erey-sharci/) | Legal words with flashcards |
+| <img src="assets/icons/garaad-bot.svg" width="36" alt=""> | [Garaad Bot](https://usaamehaaji.pages.dev/garaad-bot/) | A Somali quiz bot for Discord |
+| <img src="assets/icons/hi-message.svg" width="36" alt=""> | [HiMessage](https://usaamehaaji.pages.dev/hi-message/) | Discord messages without a name |
+| <img src="assets/icons/somali-tech-night.svg" width="36" alt=""> | [Somali Tech Night](https://usaamehaaji.pages.dev/somali-tech-night/) | An event website |
 
 ## Run it
 
@@ -30,11 +35,14 @@ python3 -m http.server 8080   # http://localhost:8080
 index.html            The page
 css/style.css         The styles
 js/main.js            The menu, moving text and contact form
-assets/               My photo, the icon and project pictures
-robots.txt, sitemap.xml
+assets/               My photo, fonts, icons and project pictures
+scripts/sync.sh       Copies the newest version of each project here
+tixraac/ galmaal/ …   The projects. Change them in their own repositories
 ```
 
-The site is published with GitHub Pages from the `main` branch.
+Fonts and icons are kept here, so the page asks no other website for anything. The contact form opens the visitor's own email app, so no data is collected.
+
+Cloudflare and GitHub Pages publish the `main` branch after every push.
 
 ## Contact
 
@@ -42,4 +50,4 @@ The site is published with GitHub Pages from the `main` branch.
 
 ## License
 
-The code is under the [MIT License](LICENSE). My photo and the text about me are not.
+The code is under the [MIT License](LICENSE). My photo and the text about me are not. The interface icons are from [Font Awesome Free](https://fontawesome.com), CC BY 4.0.

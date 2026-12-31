@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Garaad Bot: tartan aqooneed oo Af-Soomaali ah</title>
+    <meta name="description" content="Garaad Bot waa bot Discord ah oo tartan aqooneed ku qabta Af-Soomaali. A Somali quiz bot for Discord: play five questions right here." />
+    <meta name="theme-color" content="#ffc93c" />
+    <meta property="og:title" content="Garaad Bot: a Somali quiz bot for Discord" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fredoka-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="name" href="#top"><img src="icon.svg" alt="" width="44" height="44" />Garaad Bot</a>
+      <button type="button" id="language">English</button>
+      <a class="code" href="https://github.com/usaame-haaji/garaad-bot" data-en="See the code">Arag koodhka</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div>
+          <h1 data-en="How sharp is your server?">Yaa server-kaaga ugu garaad badan?</h1>
+          <p data-en="A Discord bot that runs quizzes in Somali: alone, in a duel, or team against team. Try five of its questions here.">Bot Discord ah oo tartan aqooneed ku qabta Af-Soomaali: keligaa, laba-laba, ama koox iyo koox. Shan su’aal halkan ku tijaabi.</p>
+          <a class="button" href="#setup" data-en="Put it on your server">Server-kaaga ku dar</a>
+        </div>
+        <div class="game" id="game" aria-live="polite"></div>
+      </section>
+
+      <section class="numbers">
+        <p><b>650</b><span data-en="solo questions">su’aalood oo keli ah</span></p>
+        <p><b>402</b><span data-en="duel questions">su’aalood oo duel ah</span></p>
+        <p><b>18</b><span data-en="seconds to answer">ilbiriqsi oo jawaab ah</span></p>
+      </section>
+
+      <section>
+        <h2 data-en="What people play">Waxa lagu ciyaaro</h2>
+        <ul class="games">
+          <li><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" /></svg><h3>Solo</h3><p data-en="You against the clock. A fast answer earns up to 40 points.">Adiga iyo saacadda. Jawaabta degdegta ahi waxay kuu keentaa ilaa 40 dhibcood.</p><code>?solo</code></li>
+          <li><svg viewBox="0 0 24 24"><path d="M4 4l11 11M20 4L9 15M4 20l5-5M20 20l-5-5M7 13l4 4M17 13l-4 4" /></svg><h3>Duel</h3><p data-en="Challenge one person, or play two against two.">Qof la tartan, ama laba iyo laba u ciyaara.</p><code>?duel @user</code></li>
+          <li><svg viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4c0 3 1 4 3 4M17 6h3c0 3-1 4-3 4M12 14v4M8 21h8" /></svg><h3 data-en="Tournament">Tartan weyn</h3><p data-en="Everyone signs up, and the server finds its champion.">Qof kastaa wuu isku diiwaangeliyaa, server-kuna horyaalkiisa ayuu helaa.</p><code>?isdiiwaangeli</code></li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 8v8M9.500 10h4a1.700 1.700 0 0 1 0 3.500h-3a1.700 1.700 0 0 0 0 3H15" /></svg><h3>Coins</h3><p data-en="Work, win, save in a bank and spend in the shop.">Shaqee, guulayso, bangi dhigo, dukaankana wax ka iibso.</p><code>?shaqo</code></li>
+          <li><svg viewBox="0 0 24 24"><path d="M12 7a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM16 8l3-3M17 3l4 4M9 13h.01M12 16h.01" /></svg><h3 data-en="Small games">Ciyaaro yaryar</h3><p data-en="Guess the number, minesweeper, find the imposter, two truths and a lie.">Qiyaas tirada, miinada, raadi khaa’inka, laba run iyo been.</p><code>?tiro ?miino ?find ?sheeko</code></li>
+          <li><svg viewBox="0 0 24 24"><path d="M5 21V10M12 21V3M19 21v-7" /></svg><h3 data-en="Levels">Heerar</h3><p data-en="IQ, XP, daily missions and a table of the best.">IQ, XP, hawlo maalinle ah iyo shaxda kuwa ugu fiican.</p><code>?profile ?top</code></li>
+        </ul>
+      </section>
+
+      <section class="setup" id="setup">
+        <h2 data-en="Put it on your server">Server-kaaga ku dar</h2>
+        <ol>
+          <li><p data-en="Install Node.js 18.17 or newer, and make a bot in the Discord Developer Portal with Message Content Intent turned on.">Rakib Node.js 18.17 ama ka cusub, kadibna Discord Developer Portal bot ka samee oo shid Message Content Intent.</p></li>
+          <li><p data-en="Copy the code and start it.">Koodhka soo dejiso oo bilaw.</p><pre>git clone https://github.com/usaame-haaji/garaad-bot.git
+cd garaad-bot
+npm install
+cp .env.example .env
+npm start</pre></li>
+          <li><p data-en="Write your bot token in .env before the last line. Then type ?help in Discord.">Token-ka bot-kaaga .env ku qor ka hor sadarka u dambeeya. Kadib Discord ku qor ?caawin.</p></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer><p><span data-en="Made by">Waxaa sameeyay</span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a></p><a href="https://usaamehaaji.pages.dev/#projects" data-en="More projects">Mashaariic kale</a></footer>
+  </body>
+</html>

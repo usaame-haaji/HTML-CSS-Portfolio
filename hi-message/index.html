@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HiMessage: fariin aan magac lahayn</title>
+    <meta name="description" content="HiMessage waa bot Discord ah oo xubnuhu fariin ugu diraan iyagoon magacooda muujin. A Discord bot for messages without a name: try it here." />
+    <meta name="theme-color" content="#2b1026" />
+    <meta property="og:title" content="HiMessage: messages without a name, for Discord" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="name" href="#top"><img src="icon.svg" alt="" width="42" height="42" />HiMessage</a>
+      <button type="button" id="language">English</button>
+      <a class="code" href="https://github.com/usaame-haaji/hi-message" data-en="See the code">Arag koodhka</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <h1 data-en="Say it without your name">Sheeg, magacaaguna ha muuqan</h1>
+        <p data-en="Members of a Discord server write, the host chooses what the channel sees, and nobody is shown who sent it. Try all three sides here.">Xubnaha Discord-ku way qoraan, host-ku wuxuu doortaa waxa channel-ku arko, qofna lama tuso cidda dirtay. Saddexda dhinacba halkan ku tijaabi.</p>
+      </section>
+
+      <section class="stage">
+        <form id="write">
+          <h2><span class="dot">1</span><span data-en="A member writes">Xubintu way qortaa</span></h2>
+          <label for="text" data-en="Your message">Fariintaada</label>
+          <textarea id="text" rows="5" maxlength="200" required></textarea>
+          <button type="submit" class="button" data-en="Send it">Fariin dir</button>
+          <p class="said" id="sent" role="status"></p>
+        </form>
+        <div>
+          <h2><span class="dot">2</span><span data-en="The host chooses">Host-ku wuu doortaa</span></h2>
+          <ul id="queue"></ul>
+          <div class="row"><button type="button" class="button" id="next">?next</button><button type="button" class="button quiet" id="skip">?skip</button></div>
+          <p class="said" data-en="?next shows it in the channel. ?skip drops it.">?next channel-ka ayay ku muujisaa. ?skip way tuurtaa.</p>
+        </div>
+        <div class="channel">
+          <h2><span class="dot">3</span><span data-en="The channel reads">Channel-ku wuu akhriyaa</span></h2>
+          <ul id="channel" aria-live="polite"></ul>
+        </div>
+      </section>
+
+      <section class="commands">
+        <h2 data-en="The commands">Amarrada</h2>
+        <dl>
+          <div><dt>?himassage</dt><dd data-en="Starts a session in this channel.">Kulan ayuu channel-kan ka bilaabaa.</dd></div>
+          <div><dt>?next</dt><dd data-en="Shows the next message.">Fariinta xigta ayuu muujiyaa.</dd></div>
+          <div><dt>?queue</dt><dd data-en="Shows the host what is waiting.">Host-ka ayuu tusaa waxa sugaya.</dd></div>
+          <div><dt>?skip</dt><dd data-en="Drops the next message.">Fariinta xigta ayuu tuuraa.</dd></div>
+          <div><dt>?reset</dt><dd data-en="Empties the queue.">Safka ayuu madhiyaa.</dd></div>
+          <div><dt>?tiro</dt><dd data-en="Counts what waits and what was shown.">Wuxuu tiriyaa inta sugaysa iyo inta la muujiyay.</dd></div>
+          <div><dt>?jooji</dt><dd data-en="Ends the session.">Kulanka ayuu xiraa.</dd></div>
+          <div><dt>?tilmaan</dt><dd data-en="Lists every command.">Amarrada oo dhan ayuu tusaa.</dd></div>
+        </dl>
+      </section>
+
+      <section class="honest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM12 8v5M12 16.500h.01" /></svg>
+        <div>
+          <h2 data-en="Tell your members this">Xubnahaaga tan u sheeg</h2>
+          <p data-en="Members and hosts never see who sent a message. But the bot saves the Discord ID of the sender in a file, so whoever runs the bot can look it up.">Xubnaha iyo host-ku marna ma arkaan cidda dirtay. Laakiin bot-ku Discord ID-ga qofka diray fayl ayuu ku kaydiyaa, markaa qofka bot-ka maamula ayaa eegi kara.</p>
+        </div>
+      </section>
+
+      <section class="setup">
+        <h2 data-en="Put it on your server">Server-kaaga ku dar</h2>
+        <p data-en="You need Node.js 18 or newer, and a bot from the Discord Developer Portal with Message Content Intent turned on. Write its token in .env before the last line.">Waxaad u baahan tahay Node.js 18 ama ka cusub iyo bot aad Discord Developer Portal ka samaysay oo Message Content Intent u shidan yahay. Token-kiisa .env ku qor ka hor sadarka u dambeeya.</p>
+        <pre>git clone https://github.com/usaame-haaji/hi-message.git
+cd hi-message
+npm install
+cp .env.example .env
+npm start</pre>
+      </section>
+    </main>
+
+    <footer><p><span data-en="Made by">Waxaa sameeyay</span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a></p><a href="https://usaamehaaji.pages.dev/#projects" data-en="More projects">Mashaariic kale</a></footer>
+  </body>
+</html>

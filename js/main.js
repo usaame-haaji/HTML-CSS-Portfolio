@@ -40,13 +40,12 @@ if (!reducedMotion) {
 
 const menuToggle = document.getElementById("menu-toggle");
 const navigation = document.getElementById("navigation");
-const menuIcon = menuToggle.querySelector("i");
+const menuIcon = menuToggle.querySelector("use");
 
 function closeMenu() {
   navigation.classList.remove("open");
 
-  menuIcon.classList.remove("fa-xmark");
-  menuIcon.classList.add("fa-bars");
+  menuIcon.setAttribute("href", "assets/icons.svg#bars");
 
   menuToggle.setAttribute("aria-expanded", "false");
 }
@@ -54,8 +53,7 @@ function closeMenu() {
 menuToggle.addEventListener("click", () => {
   const isOpen = navigation.classList.toggle("open");
 
-  menuIcon.classList.toggle("fa-bars", !isOpen);
-  menuIcon.classList.toggle("fa-xmark", isOpen);
+  menuIcon.setAttribute("href", `assets/icons.svg#${isOpen ? "xmark" : "bars"}`);
 
   menuToggle.setAttribute("aria-expanded", String(isOpen));
 });

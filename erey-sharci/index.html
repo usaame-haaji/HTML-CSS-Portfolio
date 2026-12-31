@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Erey Sharci: ereyada sharciga, Soomaali iyo Ingiriis</title>
+    <meta
+      name="description"
+      content="Somali-English legal glossary with flashcards. Baro ereyada sharciga, Soomaali iyo Ingiriis."
+    />
+    <meta name="theme-color" content="#4189dd" />
+    <meta property="og:title" content="Erey Sharci: legal words in Somali and English" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://usaamehaaji.pages.dev/erey-sharci/" />
+    <meta property="og:url" content="https://usaamehaaji.pages.dev/erey-sharci/" />
+    <meta property="og:image" content="https://usaamehaaji.pages.dev/assets/projects/erey-sharci.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon-180.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="src/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1><img src="assets/icon.svg" alt="" width="44" height="44" />Erey Sharci</h1>
+      <p data-word="tagline"></p>
+      <button type="button" class="link" id="language" data-word="other"></button>
+    </header>
+
+    <main>
+      <section class="study" aria-live="polite">
+        <div id="card"></div>
+        <div class="study-foot">
+          <p id="left"></p>
+          <fieldset>
+            <legend data-word="direction"></legend>
+            <label><input type="radio" name="direction" value="so" /><span data-word="soFirst"></span></label>
+            <label><input type="radio" name="direction" value="en" /><span data-word="enFirst"></span></label>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="glossary" aria-labelledby="glossary-title">
+        <div class="glossary-head">
+          <h2 id="glossary-title" data-word="glossary"></h2>
+          <p id="learned"></p>
+          <input type="search" id="search" autocomplete="off" />
+          <div class="topics" id="topics" role="group"></div>
+          <p id="count" role="status"></p>
+        </div>
+        <dl id="terms"></dl>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <span data-word="help"></span>
+        <a href="https://github.com/usaame-haaji/erey-sharci/issues/new" data-word="suggest"></a>
+      </p>
+      <p>
+        <button type="button" class="link" id="reset" data-word="reset"></button>
+        <span><span data-word="builtBy"></span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a>. <a href="https://usaamehaaji.pages.dev/#projects" data-word="moreTools"></a></span>
+      </p>
+    </footer>
+  </body>
+</html>
