@@ -10,9 +10,9 @@ My personal website, and the home of everything I have made. Plain HTML, CSS and
 
 | | Project | What it does |
 | --- | --- | --- |
-| <img src="assets/icons/galmaal-xafiis.svg" width="36" alt=""> | [Galmaal Xafiis](https://galmaal-xafiis.usaamehaji10.workers.dev/) | A complete system for law offices |
+| <img src="assets/icons/galmaal-xafiis.svg" width="36" alt=""> | [Galmaal](https://galmaal-xafiis.usaamehaji10.workers.dev/) | The website where a law firm registers clients, starts cases and prints the invoice |
 | <img src="assets/icons/tixraac.svg" width="36" alt=""> | [Tixraac](https://usaamehaaji.pages.dev/tixraac/) | OSCOLA 5 footnotes and bibliographies |
-| <img src="assets/icons/galmaal.svg" width="36" alt=""> | [Galmaal](https://usaamehaaji.pages.dev/galmaal/) | Cases and court dates in one browser |
+| <img src="assets/icons/galmaal.svg" width="36" alt=""> | [Galmaal mini](https://usaamehaaji.pages.dev/galmaal/) | Cases and court dates in one browser |
 | <img src="assets/icons/heshiis.svg" width="36" alt=""> | [Heshiis](https://usaamehaaji.pages.dev/heshiis/) | Contracts in Somali and English |
 | <img src="assets/icons/erey-sharci.svg" width="36" alt=""> | [Erey Sharci](https://usaamehaaji.pages.dev/erey-sharci/) | Legal words with flashcards |
 | <img src="assets/icons/garaad-bot.svg" width="36" alt=""> | [Garaad Bot](https://usaamehaaji.pages.dev/garaad-bot/) | A Somali quiz bot for Discord |

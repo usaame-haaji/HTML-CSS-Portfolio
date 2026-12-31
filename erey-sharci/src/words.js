@@ -2,7 +2,7 @@
 export const WORDS = {
   so: {
     pageTitle: 'Erey Sharci: ereyada sharciga, Soomaali iyo Ingiriis',
-    tagline: 'Ereyada sharciga, Soomaali iyo Ingiriis.',
+    tagline: 'Baro ereyada sharciga.',
     other: 'English',
     direction: 'Su’aasha',
     soFirst: 'Soomaali',
@@ -31,7 +31,7 @@ export const WORDS = {
   },
   en: {
     pageTitle: 'Erey Sharci: legal words in Somali and English',
-    tagline: 'Legal words in Somali and English.',
+    tagline: 'Learn the words of the law.',
     other: 'Soomaali',
     direction: 'Ask me in',
     soFirst: 'Somali',

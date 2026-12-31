@@ -8,7 +8,7 @@
       name="description"
       content="Contract builder in Somali and English. Heshiis kiro, adeeg iyo amaah: buuxi foomka, daabac heshiiska."
     />
-    <meta name="theme-color" content="#4a1f3d" />
+    <meta name="theme-color" content="#ffffff" />
     <meta property="og:title" content="Heshiis: contracts in Somali and English" />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://usaamehaaji.pages.dev/heshiis/" />
@@ -23,31 +23,35 @@
     <script type="module" src="src/app.js"></script>
   </head>
   <body>
+    <header>
+      <a class="name" href="./"><img src="assets/icon.svg" alt="" width="44" height="44" />Heshiis</a>
+      <button type="button" class="pill" id="language" data-icon="language" data-word="other"></button>
+    </header>
+
+    <div class="intro">
+      <h1 data-word="tagline"></h1>
+      <fieldset class="kinds">
+        <legend data-word="kind"></legend>
+        <div id="kinds"></div>
+      </fieldset>
+    </div>
+
     <div class="desk">
-      <div class="panel">
-        <header>
-          <h1><img src="assets/icon.svg" alt="" width="44" height="44" />Heshiis</h1>
-          <button type="button" class="link" id="language" data-word="other"></button>
-          <p data-word="tagline"></p>
-        </header>
-
-        <form id="form" autocomplete="off">
-          <fieldset class="kinds">
-            <legend data-word="kind"></legend>
-            <div id="kinds"></div>
-          </fieldset>
-          <button type="button" class="link" id="example" data-word="example"></button>
-          <div id="fields"></div>
-          <button type="button" class="link" id="clear" data-word="clear"></button>
-        </form>
-
-        <footer>
-          <p data-word="disclaimer"></p>
-          <p><span data-word="builtBy"></span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a>. <a href="https://usaamehaaji.pages.dev/#projects" data-word="moreTools"></a></p>
-        </footer>
-      </div>
+      <form id="form" autocomplete="off">
+        <div class="form-head">
+          <h2 data-word="fill"></h2>
+          <button type="button" class="pill" id="example" data-icon="example" data-word="example"></button>
+        </div>
+        <div id="fields"></div>
+        <button type="button" class="link" id="clear" data-icon="clear" data-word="clear"></button>
+      </form>
 
       <main>
+        <div class="status" role="status">
+          <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+          <p id="progress"></p>
+          <ul id="warnings"></ul>
+        </div>
         <div class="toolbar">
           <fieldset class="view">
             <legend data-word="show"></legend>
@@ -55,16 +59,17 @@
             <label><input type="radio" name="view" value="en" /><span data-word="showEn"></span></label>
             <label><input type="radio" name="view" value="both" /><span data-word="showBoth"></span></label>
           </fieldset>
-          <button type="button" class="primary" id="print" data-word="print"></button>
-          <button type="button" class="link" id="copy" data-word="copy"></button>
-        </div>
-        <div class="status" role="status">
-          <p id="progress"></p>
-          <ul id="warnings"></ul>
+          <button type="button" class="pill" id="copy" data-icon="copy" data-word="copy"></button>
+          <button type="button" class="primary" id="print" data-icon="print" data-word="print"></button>
         </div>
         <article id="paper"></article>
       </main>
     </div>
+
+    <footer>
+      <p data-word="disclaimer"></p>
+      <p><span data-word="builtBy"></span> <a href="https://github.com/usaame-haaji">Usaame Haaji</a>. <a href="https://usaamehaaji.pages.dev/#projects" data-word="moreTools"></a></p>
+    </footer>
     <p id="toast" role="status"></p>
   </body>
 </html>

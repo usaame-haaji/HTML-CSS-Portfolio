@@ -1,5 +1,6 @@
 import { TEMPLATES } from './templates.js';
 import { build, missing, toText, warnings } from './contract.js';
+import { icon } from './icons.js';
 import { WORDS } from './words.js';
 import { load, save } from './store.js';
 
@@ -32,6 +33,7 @@ function renderPage() {
   document.title = words().pageTitle;
   document.querySelectorAll('[data-word]').forEach((node) => {
     node.textContent = words()[node.dataset.word];
+    if (node.dataset.icon) node.prepend(icon(node.dataset.icon));
   });
   document.querySelectorAll('[name=view]').forEach((input) => {
     input.checked = input.value === state.view;
@@ -45,7 +47,7 @@ function renderForm() {
     ...Object.entries(TEMPLATES).map(([type, { name }]) =>
       el(
         'label',
-        {},
+        { className: type },
         el('input', {
           type: 'radio',
           name: 'kind',
@@ -57,7 +59,7 @@ function renderForm() {
             renderPaper();
           },
         }),
-        el('span', { textContent: name[state.language] }),
+        el('span', {}, icon(type), el('b', { textContent: name[state.language] })),
       ),
     ),
   );
@@ -102,6 +104,7 @@ function renderField(field) {
 
 function renderPaper() {
   const paper = $('#paper');
+  document.body.dataset.kind = state.type;
   paper.classList.toggle('both', state.view === 'both');
   const [first, second] = languages().map((language) => ({ language, ...build(state.type, data(), language) }));
   const pair = (draw) => [first, second].filter(Boolean).map((contract) => draw(contract));
@@ -177,9 +180,11 @@ function signatures(contracts) {
 
 function renderStatus() {
   const blanks = missing(state.type, data()).length;
-  $('#progress').textContent = `${blanks ? words().left(blanks) : words().ready} ${words().hint}`;
+  const all = missing(state.type, {}).length;
+  $('#bar').style.width = `${((all - blanks) / all) * 100}%`;
+  $('#progress').replaceChildren(...(blanks ? [] : [icon('ready')]), el('b', { textContent: blanks ? words().left(blanks) : words().ready }), ` ${words().hint}`);
   $('#warnings').replaceChildren(
-    ...warnings(state.type, data()).map((key) => el('li', { textContent: words().warnings[key] })),
+    ...warnings(state.type, data()).map((key) => el('li', {}, icon('warn'), words().warnings[key])),
   );
 }
 

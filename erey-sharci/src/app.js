@@ -1,5 +1,6 @@
 import { TERMS, TOPICS, searchTerms } from './terms.js';
 import { TOP_LEVEL, answer, dayNumber, emptyProgress, levelOf, queue } from './cards.js';
+import { icon } from './icons.js';
 import { star } from './star.js';
 import { WORDS } from './words.js';
 import { load, save } from './store.js';
@@ -20,12 +21,15 @@ function el(tag, props = {}, ...children) {
 
 const state = { ...load(), topic: 'all', open: false, last: null };
 const words = () => WORDS[state.language];
+/** A topic has its own colour and icon, everywhere on the page. */
+const badge = (topic) => el('span', { className: 'badge' }, icon(topic));
 
 // ---------- Flashcard ----------
 
 function renderCard() {
   const cards = queue(TERMS, state.progress, dayNumber(), state.last);
   $('#left').textContent = cards.length ? words().left(cards.length) : '';
+  $('#card').className = cards.length ? cards[0].topic : 'done';
   $('#card').replaceChildren(...(cards.length ? card(cards[0]) : done()));
 }
 
@@ -35,20 +39,21 @@ function card(term) {
   const level = levelOf(state.progress, term.id);
 
   const front = el('p', { className: 'term', lang: question, textContent: term[question] });
+  const top = el('div', { className: 'card-top' }, badge(term.topic), el('b', { textContent: TOPICS[term.topic][state.language] }), star(level, words().level(level)));
   if (!state.open) {
     return [
-      star(level, words().level(level)),
+      top,
       front,
       el('p', { className: 'meaning', textContent: words().think }),
       el(
         'div',
         { className: 'answers' },
-        el('button', { type: 'button', className: 'main', textContent: words().reveal, onclick: open }),
+        el('button', { type: 'button', className: 'main', onclick: open }, icon('reveal'), words().reveal),
       ),
     ];
   }
   return [
-    star(level, words().level(level)),
+    top,
     front,
     el('p', { className: 'term reply', lang: reply, textContent: term[reply] }),
     el('p', { className: 'meaning', lang: 'en', textContent: term.enMeaning }),
@@ -56,10 +61,10 @@ function card(term) {
     el(
       'div',
       { className: 'answers' },
-      el('button', { type: 'button', className: 'main', textContent: words().knew, onclick: () => rate(term, true) }),
-      el('button', { type: 'button', textContent: words().forgot, onclick: () => rate(term, false) }),
+      el('button', { type: 'button', className: 'main knew', onclick: () => rate(term, true) }, icon('knew'), words().knew),
+      el('button', { type: 'button', className: 'forgot', onclick: () => rate(term, false) }, icon('forgot'), words().forgot),
       canSpeak &&
-        el('button', { type: 'button', className: 'link', textContent: words().listen, onclick: () => speak(term.en) }),
+        el('button', { type: 'button', className: 'listen', onclick: () => speak(term.en) }, icon('listen'), words().listen),
     ),
   ];
 }
@@ -102,14 +107,14 @@ function renderTopics() {
     ...options.map(([topic, name]) =>
       el('button', {
         type: 'button',
-        textContent: name[state.language],
+        className: topic,
         'aria-pressed': String(topic === state.topic),
         onclick: () => {
           state.topic = topic;
           renderTopics();
           renderGlossary();
         },
-      }),
+      }, badge(topic), name[state.language]),
     ),
   );
 }
@@ -124,7 +129,8 @@ function renderGlossary() {
       const level = levelOf(state.progress, term.id);
       return el(
         'div',
-        {},
+        { className: term.topic },
+        badge(term.topic),
         star(level, words().level(level)),
         el('dt', {}, el('b', { lang: 'so', textContent: term.so }), ' ', el('span', { lang: 'en', textContent: term.en })),
         el(
@@ -143,6 +149,7 @@ function render() {
   document.title = words().pageTitle;
   document.querySelectorAll('[data-word]').forEach((node) => {
     node.textContent = words()[node.dataset.word];
+    if (node.dataset.icon) node.prepend(icon(node.dataset.icon));
   });
   $('#search').placeholder = words().search;
   $('#search').setAttribute('aria-label', words().search);
