@@ -10,11 +10,12 @@ My personal website, and the home of everything I have made. Plain HTML, CSS and
 
 | | Project | What it does |
 | --- | --- | --- |
-| <img src="assets/icons/galmaal-xafiis.svg" width="36" alt=""> | [Galmaal](https://galmaal-xafiis.usaamehaji10.workers.dev/) | The website where a law firm registers clients, starts cases and prints the invoice |
+| <img src="assets/icons/galmaal.svg" width="36" alt=""> | [Galmaal](https://galmaal-xafiis.usaamehaji10.workers.dev/) | The website where a law firm registers clients, starts cases and prints the invoice |
 | <img src="assets/icons/tixraac.svg" width="36" alt=""> | [Tixraac](https://usaamehaaji.pages.dev/tixraac/) | OSCOLA 5 footnotes and bibliographies |
 | <img src="assets/icons/galmaal.svg" width="36" alt=""> | [Galmaal mini](https://usaamehaaji.pages.dev/galmaal/) | Cases and court dates in one browser |
 | <img src="assets/icons/heshiis.svg" width="36" alt=""> | [Heshiis](https://usaamehaaji.pages.dev/heshiis/) | Contracts in Somali and English |
 | <img src="assets/icons/erey-sharci.svg" width="36" alt=""> | [Erey Sharci](https://usaamehaaji.pages.dev/erey-sharci/) | Legal words with flashcards |
+| <img src="assets/icons/garaad-play.svg" width="36" alt=""> | [Garaad Play](https://garaadplay.usaamehaji10.workers.dev/) | Seventeen party games in English and Somali |
 | <img src="assets/icons/garaad-bot.svg" width="36" alt=""> | [Garaad Bot](https://usaamehaaji.pages.dev/garaad-bot/) | A Somali quiz bot for Discord |
 | <img src="assets/icons/hi-message.svg" width="36" alt=""> | [HiMessage](https://usaamehaaji.pages.dev/hi-message/) | Discord messages without a name |
 | <img src="assets/icons/somali-tech-night.svg" width="36" alt=""> | [Somali Tech Night](https://usaamehaaji.pages.dev/somali-tech-night/) | An event website |
