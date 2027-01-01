@@ -37,3 +37,12 @@ export function saveLanguage(language) {
     // The page still works; the choice is forgotten when it closes.
   }
 }
+
+/** look.js reads it again before the page is drawn. */
+export function saveLook(look) {
+  try {
+    localStorage.setItem('galmaal-look', look);
+  } catch {
+    // Dark again next time.
+  }
+}

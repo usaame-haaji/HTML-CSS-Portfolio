@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="so">
+<html lang="so" data-look="black">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,28 +8,33 @@
       name="description"
       content="Case and deadline tracker for lawyers, in Somali and English. Maareynta kiisaska iyo ballamaha maxkamadda."
     />
-    <meta name="theme-color" content="#1f3350" />
+    <meta name="theme-color" content="#15090b" />
     <meta property="og:title" content="Galmaal: cases and deadlines in Somali and English" />
     <meta property="og:type" content="website" />
     <link rel="canonical" href="https://usaamehaaji.pages.dev/galmaal/" />
     <meta property="og:url" content="https://usaamehaaji.pages.dev/galmaal/" />
-    <meta property="og:image" content="https://usaamehaaji.pages.dev/assets/projects/galmaal.webp" />
+    <meta property="og:image" content="https://usaamehaaji.pages.dev/galmaal/brand/share.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="assets/icon-180.png" />
     <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="preload" href="assets/fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="look.js"></script>
     <link rel="stylesheet" href="styles.css" />
     <script type="module" src="src/app.js"></script>
   </head>
   <body>
     <header>
-      <div>
-        <h1><img src="assets/icon.svg" alt="" width="44" height="44" />Galmaal</h1>
-        <p data-word="tagline"></p>
-      </div>
-      <button type="button" class="link" id="language" data-word="other"></button>
+      <svg viewBox="0 -712 3851 724" role="img" aria-label="Galmaal"><path class="folder-g" transform="translate(0 -704) scale(3.1786)" d="M32 0H88C98 0 106 4 112 12L124 28H220V80H62A6 6 0 0 0 56 86V166A6 6 0 0 0 62 172H166V152H114V112H220V192A32 32 0 0 1 188 224H32A32 32 0 0 1 0 192V32A32 32 0 0 1 32 0Z" /><path class="letters" transform="translate(-22 0)" d="M1027.5 10.0Q959.5 10.0 906.6 -23.0Q853.8 -56.0 823.6 -113.2Q793.5 -170.5 793.5 -244.2Q793.5 -318.2 823.6 -375.9Q853.8 -433.5 906.6 -466.2Q959.5 -499.0 1027.5 -499.0Q1073.5 -499.0 1111.5 -482.2Q1149.5 -465.5 1174.1 -435.8Q1198.8 -406.0 1204.0 -367.5V-121.5Q1198.8 -83.0 1174.2 -53.2Q1149.8 -23.5 1111.6 -6.8Q1073.5 10.0 1027.5 10.0ZM1065 -145Q1108 -145 1134.2 -172.9Q1160.5 -200.8 1160.5 -244.5Q1160.5 -274.0 1148.8 -296.1Q1137.0 -318.2 1115.5 -331.1Q1094 -344 1065.8 -344.0Q1037.8 -344.0 1016.2 -331.1Q994.8 -318.2 982.1 -295.8Q969.5 -273.2 969.5 -244.5Q969.5 -215.8 981.8 -193.2Q994.0 -170.8 1015.9 -157.9Q1037.8 -145.0 1065 -145ZM1154.2 0.0V-131.2L1179.2 -250.5L1154.2 -368.8V-489.0H1325V0Z M1408.5 0.0V-729.0H1583V0Z M1666.5 0.0V-489.0H1841V0ZM1973.5 0.0V-283.0Q1973.5 -313.8 1954.8 -331.2Q1936.0 -348.8 1907.8 -348.8Q1888.2 -348.8 1873.0 -340.9Q1857.8 -333.0 1849.4 -318.4Q1841.0 -303.8 1841 -283L1773.2 -310.0Q1773.2 -368.8 1799.1 -411.0Q1825.0 -453.2 1869.0 -476.1Q1913 -499 1968.5 -499.0Q2018.8 -499.0 2059.4 -475.5Q2100 -452 2124.0 -410.1Q2148.0 -368.2 2148.0 -310.8V0ZM2280.5 0.0V-283.0Q2280.5 -313.8 2261.8 -331.2Q2243.0 -348.8 2214.8 -348.8Q2195.5 -348.8 2180.1 -340.9Q2164.8 -333.0 2156.4 -318.4Q2148.0 -303.8 2148 -283L2046.2 -288.2Q2047.5 -353.8 2074.9 -400.9Q2102.2 -448.0 2149.6 -473.5Q2197 -499 2257 -499Q2314.2 -499.0 2358.9 -474.8Q2403.5 -450.5 2429.2 -405.2Q2455 -360 2455.0 -296.5V0Z M2731.5 10.0Q2663.5 10.0 2610.6 -23.0Q2557.8 -56.0 2527.6 -113.2Q2497.5 -170.5 2497.5 -244.2Q2497.5 -318.2 2527.6 -375.9Q2557.8 -433.5 2610.6 -466.2Q2663.5 -499.0 2731.5 -499.0Q2777.5 -499.0 2815.5 -482.2Q2853.5 -465.5 2878.1 -435.8Q2902.8 -406.0 2908.0 -367.5V-121.5Q2902.8 -83.0 2878.2 -53.2Q2853.8 -23.5 2815.6 -6.8Q2777.5 10.0 2731.5 10.0ZM2769 -145Q2812 -145 2838.2 -172.9Q2864.5 -200.8 2864.5 -244.5Q2864.5 -274.0 2852.8 -296.1Q2841.0 -318.2 2819.5 -331.1Q2798 -344 2769.8 -344.0Q2741.8 -344.0 2720.2 -331.1Q2698.8 -318.2 2686.1 -295.8Q2673.5 -273.2 2673.5 -244.5Q2673.5 -215.8 2685.8 -193.2Q2698.0 -170.8 2719.9 -157.9Q2741.8 -145.0 2769 -145ZM2858.2 0.0V-131.2L2883.2 -250.5L2858.2 -368.8V-489.0H3029V0Z M3316.5 10.0Q3248.5 10.0 3195.6 -23.0Q3142.8 -56.0 3112.6 -113.2Q3082.5 -170.5 3082.5 -244.2Q3082.5 -318.2 3112.6 -375.9Q3142.8 -433.5 3195.6 -466.2Q3248.5 -499.0 3316.5 -499.0Q3362.5 -499.0 3400.5 -482.2Q3438.5 -465.5 3463.1 -435.8Q3487.8 -406.0 3493.0 -367.5V-121.5Q3487.8 -83.0 3463.2 -53.2Q3438.8 -23.5 3400.6 -6.8Q3362.5 10.0 3316.5 10.0ZM3354 -145Q3397 -145 3423.2 -172.9Q3449.5 -200.8 3449.5 -244.5Q3449.5 -274.0 3437.8 -296.1Q3426.0 -318.2 3404.5 -331.1Q3383 -344 3354.8 -344.0Q3326.8 -344.0 3305.2 -331.1Q3283.8 -318.2 3271.1 -295.8Q3258.5 -273.2 3258.5 -244.5Q3258.5 -215.8 3270.8 -193.2Q3283.0 -170.8 3304.9 -157.9Q3326.8 -145.0 3354 -145ZM3443.2 0.0V-131.2L3468.2 -250.5L3443.2 -368.8V-489.0H3614V0Z M3697.5 0.0V-729.0H3872V0Z" /></svg>
+      <button type="button" class="pill" id="language" data-word="other"></button>
+      <button type="button" class="pill round" id="look">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" /></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg>
+      </button>
     </header>
+
+    <h1 data-word="tagline"></h1>
 
     <main>
       <div class="side">
@@ -63,6 +68,14 @@
         </div>
       </section>
     </main>
+
+    <aside class="office">
+      <div>
+        <h2 data-word="officeTitle"></h2>
+        <p data-word="officeText"></p>
+      </div>
+      <a class="primary" href="https://galmaal-xafiis.usaamehaji10.workers.dev/" data-word="officeOpen"></a>
+    </aside>
 
     <footer>
       <p data-word="privacy"></p>

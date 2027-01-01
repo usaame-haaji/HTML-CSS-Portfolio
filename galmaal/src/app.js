@@ -52,9 +52,19 @@ function render() {
   $('#language').lang = language === 'so' ? 'en' : 'so';
   $('#search').placeholder = words().search;
   $('#search').setAttribute('aria-label', words().search);
+  renderLook();
   renderAgenda();
   renderFolders();
   renderCalculator();
+}
+
+/** The button says what a press will bring. */
+function renderLook() {
+  const { dataset } = document.documentElement;
+  const label = dataset.look === 'black' ? words().makeWhite : words().makeBlack;
+  $('#look').title = label;
+  $('#look').setAttribute('aria-label', label);
+  $('meta[name=theme-color]').content = getComputedStyle(document.documentElement).getPropertyValue('--page').trim();
 }
 
 function renderAgenda() {
@@ -244,6 +254,12 @@ $('#language').addEventListener('click', () => {
   language = language === 'so' ? 'en' : 'so';
   store.saveLanguage(language);
   render();
+});
+$('#look').addEventListener('click', () => {
+  const { dataset } = document.documentElement;
+  dataset.look = dataset.look === 'black' ? 'white' : 'black';
+  store.saveLook(dataset.look);
+  renderLook();
 });
 $('#search').addEventListener('input', renderFolders);
 $('#new-case').addEventListener('click', () => openEditor());
