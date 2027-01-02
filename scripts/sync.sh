@@ -22,7 +22,6 @@ while read -r repo folder to; do
   echo "$to"
 done <<'LIST'
 galmaal . galmaal
-erey-sharci . erey-sharci
 garaad-bot docs garaad-bot
 hi-message docs hi-message
 Somali-Tech-Night . somali-tech-night
