@@ -21,9 +21,7 @@ while read -r repo folder to; do
     --exclude=node_modules --exclude=README.md --exclude=package.json --exclude=screenshot.png -cf - . | tar -C "$to" -xf -
   echo "$to"
 done <<'LIST'
-tixraac . tixraac
 galmaal . galmaal
-heshiis . heshiis
 erey-sharci . erey-sharci
 garaad-bot docs garaad-bot
 hi-message docs hi-message
